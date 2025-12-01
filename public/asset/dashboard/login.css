@@ -1,0 +1,56 @@
+ body {
+     /* background: linear-gradient(135deg, #6C63FF, #48C6EF); */
+     min-height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+
+ .login-card {
+     border-radius: 1rem;
+     box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+     overflow: hidden;
+ }
+
+ .login-card .card-body {
+     padding: 2rem;
+ }
+
+ .social-btns .btn {
+     margin-bottom: 0.5rem;
+ }
+
+ .form-floating>.form-control:focus~label,
+ .form-floating>.form-control:not(:placeholder-shown)~label {
+     opacity: 0.7;
+     transform: scale(0.85) translateY(-1.5rem);
+ }
+ 
+.four-of-four {
+     height: 100%;
+     margin: 0;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background-color: #f8f9fa;
+     font-family: 'Arial', sans-serif;
+ }
+
+ .error-container {
+     text-align: center;
+ }
+
+ .error-code {
+     font-size: 10rem;
+     font-weight: bold;
+     color: #dc3545;
+ }
+
+ .error-message {
+     font-size: 1.5rem;
+     margin-bottom: 2rem;
+ }
+
+ .btn-home {
+     font-size: 1.2rem;
+ }
